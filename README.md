@@ -66,8 +66,6 @@
 ![RAG](https://img.shields.io/badge/RAG-7C3AED?style=flat-square)
 ![Embeddings](https://img.shields.io/badge/Embeddings-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 ![Vector Search](https://img.shields.io/badge/Vector_Search-4F6D8F?style=flat-square)
-![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square)
-![RAGAS](https://img.shields.io/badge/RAGAS-0EA5E9?style=flat-square)
 
 **Tools**
 
